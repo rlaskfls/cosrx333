@@ -342,7 +342,7 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  margin-top: var(--hero-stack-gap);
+  margin-top: calc(var(--hero-stack-gap) - 20px);
   font-size: 0.9rem;
   font-weight: 500;
   letter-spacing: -0.01em;
