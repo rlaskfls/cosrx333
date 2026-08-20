@@ -26,12 +26,6 @@ function QrMotif() {
 export function Hero({ number, onClaim }: HeroProps) {
   return (
     <header className="hero">
-      <div className="hero-meta">
-        <span className="kicker">01</span>
-        <span className="meta-dot" aria-hidden="true" />
-        <span className="kicker">Entry</span>
-      </div>
-
       <p className="signal-chip">
         <span className="live-dot" aria-hidden="true" />
         Signal detected
