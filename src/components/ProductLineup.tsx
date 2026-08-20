@@ -5,13 +5,11 @@ import { RevealSection } from './RevealSection'
 type ProductLineupProps = {
   selectedId: string | null
   onSelect: (id: string) => void
-  onDiscover: (number: string) => void
 }
 
 export function ProductLineup({
   selectedId,
   onSelect,
-  onDiscover,
 }: ProductLineupProps) {
   return (
     <RevealSection id="products" index="04">
@@ -27,7 +25,6 @@ export function ProductLineup({
             product={product}
             selected={selectedId === product.id}
             onSelect={onSelect}
-            onDiscover={onDiscover}
           />
         ))}
       </div>

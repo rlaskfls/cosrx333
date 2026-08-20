@@ -1,4 +1,3 @@
-import { CAMPAIGN } from '../data/campaign'
 import { Specimen } from './Specimen'
 
 type HeroProps = {
@@ -28,9 +27,9 @@ export function Hero({ number, onClaim }: HeroProps) {
   return (
     <header className="hero">
       <div className="hero-meta">
-        <span className="kicker">01 / Entry</span>
+        <span className="kicker">01</span>
         <span className="meta-dot" aria-hidden="true" />
-        <span className="kicker">{CAMPAIGN.name}</span>
+        <span className="kicker">Entry</span>
       </div>
 
       <p className="signal-chip">
@@ -48,7 +47,7 @@ export function Hero({ number, onClaim }: HeroProps) {
 
       <Specimen className="hero-specimen">
         <div className="hero-specimen-top">
-          <span className="kicker">Detected number</span>
+          <span className="kicker">Your number</span>
           <QrMotif />
         </div>
         <p className="hero-number">{number}</p>
@@ -61,7 +60,6 @@ export function Hero({ number, onClaim }: HeroProps) {
 
       <button className="btn hero-cta" type="button" onClick={onClaim}>
         Claim your first product
-        <span aria-hidden="true">→</span>
       </button>
 
       <a className="scroll-cue" href="#about">

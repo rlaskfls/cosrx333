@@ -13,6 +13,7 @@ import { ProductLineup } from './components/ProductLineup'
 import { RewardGate } from './components/RewardGate'
 import { RewardModal } from './components/RewardModal'
 import { SightingsGallery } from './components/SightingsGallery'
+import { SightMoreSignals } from './components/SightMoreSignals'
 import { SignalBar } from './components/SignalBar'
 import { SocialLeague } from './components/SocialLeague'
 import { resolveLandingSignal } from './data/campaign'
@@ -58,7 +59,6 @@ export default function App() {
           <ProductLineup
             selectedId={selectedProductId}
             onSelect={setSelectedProductId}
-            onDiscover={setSelectedNumber}
           />
           <HowItWorks />
           <RewardGate onClaim={openReward} />
@@ -67,10 +67,11 @@ export default function App() {
             activeNumber={detectedNumber}
             onSelect={setSelectedNumber}
           />
+          <SightMoreSignals />
           <FinalCTA />
         </main>
       )}
-      <Footer number={detectedNumber} />
+      <Footer />
       <RewardModal
         open={rewardOpen}
         number={detectedNumber}

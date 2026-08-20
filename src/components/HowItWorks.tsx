@@ -17,6 +17,10 @@ export function HowItWorks() {
           </li>
         ))}
       </ol>
+      <a className="btn slogan-share" href="#milestone-pyramid">
+        View guidelines
+        <span aria-hidden="true">→</span>
+      </a>
     </RevealSection>
   )
 }

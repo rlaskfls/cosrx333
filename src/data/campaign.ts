@@ -1,3 +1,5 @@
+import { publicAsset } from '../lib/publicAsset'
+
 export const CAMPAIGN = {
   name: 'COSRX Manifestation League',
   slogan: 'This is meant for you.',
@@ -40,11 +42,11 @@ export const products: Product[] = [
     angelNumber: '111',
     name: 'The Peptide Collagen Hydrogel Eye-Patch',
     description: 'A hydrogel eye patch for a short ritual around the eye area.',
-    campaignLabel: 'Begin',
-    campaignCopy: '111 marks a beginning. Start simple.',
+    campaignLabel: '111 marks a beginning.',
+    campaignCopy: '',
     cta: 'Go to shop',
     accent: 'pink',
-    image: '/img/111.png',
+    image: publicAsset('img/111.png'),
     shopUrl:
       'https://www.cosrx.com/collections/eye-care/products/the-peptide-collagen-hydrogel-eye-patch',
   },
@@ -54,22 +56,26 @@ export const products: Product[] = [
     name: 'The 6 Peptide Skin Booster',
     description:
       'A peptide booster that layers easily and supports a smoother, more hydrated look.',
-    campaignLabel: 'Reset',
-    campaignCopy: '666 is your reset. Return to your routine.',
+    campaignLabel: '666 is your reset.',
+    campaignCopy: '',
     cta: 'Go to shop',
     accent: 'neutral',
-    image: '/img/666.png',
+    image: publicAsset('img/666.png'),
+    shopUrl:
+      'https://www.cosrx.com/collections/peptide/products/the-6-peptide-skin-booster-serum',
   },
   {
     id: 'glow-pad',
     angelNumber: '888',
     name: 'Peptide Collagen Lifting Glow Pad',
     description: 'A glow pad for a refreshing everyday step.',
-    campaignLabel: 'Glow',
-    campaignCopy: '888 is momentum. Keep going.',
+    campaignLabel: '888 is momentum.',
+    campaignCopy: '',
     cta: 'Go to shop',
     accent: 'neutral',
-    image: '/img/888.png',
+    image: publicAsset('img/888.png'),
+    shopUrl:
+      'https://www.cosrx.com/collections/peptide/products/one-step-original-peptide-collagen-lifting-glow-pad',
   },
 ]
 
@@ -92,9 +98,10 @@ export const signals: AngelSignal[] = [
   {
     number: '333',
     keyword: 'Creativity',
-    phrase: 'Alignment / Expression / Forward motion',
-    interpretation: 'Keep moving. Trust your direction and keep building your routine.',
-    affirmation: 'Keep going. The ritual is already in motion.',
+    phrase: 'Creation / Expression / Play',
+    interpretation:
+      'A cue to invent your own ritual, not to copy someone else.',
+    affirmation: 'Make the ritual yours.',
   },
   {
     number: '444',

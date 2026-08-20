@@ -1,4 +1,5 @@
 import { CAMPAIGN } from '../data/campaign'
+import { publicAsset } from '../lib/publicAsset'
 import { RevealSection } from './RevealSection'
 
 export function CampaignIntro() {
@@ -14,7 +15,7 @@ export function CampaignIntro() {
       <blockquote className="slogan-block">
         <img
           className="slogan-image"
-          src="/img/campaign.png"
+          src={publicAsset('img/campaign.png')}
           alt={CAMPAIGN.slogan}
         />
         <cite>Sometimes a routine starts with a sign.</cite>
